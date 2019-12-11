@@ -1,7 +1,3 @@
-Simple method of exporting rowset data to an Excel instance. 
-### Field Change PeopleCode
-Add to the event that triggers the export
-[Export Field Change](https://github.com/reevesba/PeopleCode/blob/master/export-to-excel/export-field-change.pcode)
-
-### IScript
-Add to a record FieldFormula event
+## Simple method of exporting rowset data to an Excel instance. 
+  1. Add export-field-change.pcode to the field change event.
+  2. Add export-iscript.pcode to a work record field formula event.
