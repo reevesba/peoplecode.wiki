@@ -10,7 +10,7 @@ This wiki will discuss the development of some of these row action buttons/links
 
 
 ## Classic Scroll Area Example
-![classic scroll area] (https://github.com/reevesba/peoplecode/blob/master/fluid-scroll-areas/images/classic-scroll.png)
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/classic-scroll.png|alt=classicscroll]]
 
 ## Fluid Scroll Area Example
 
