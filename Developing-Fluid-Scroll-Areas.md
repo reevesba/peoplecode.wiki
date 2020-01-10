@@ -1,4 +1,3 @@
-# Developing Fluid Scroll Areas
 ## Introduction
 Developing scroll areas in Fluid can be challenging. In classic, several row action buttons are provided by default. This includes row insert, row delete, Top, Previous, Row Counter, Next, Bottom, Find and View All. In contrast, Fluid scroll areas only include row insert and row delete by default. Many users rely on this functionality and would find the page to be less useful without it.
 This wiki will discuss the development of some of these row action buttons/links. Specifically, the development of row insert, row delete, Previous, Next, Row Counter and View All row action buttons will be covered. This includes functionality and style considerations. 
@@ -11,7 +10,7 @@ This wiki will discuss the development of some of these row action buttons/links
 
 
 ## Classic Scroll Area Example
-![classic scroll area] (fluid-scroll-areas/images/classic-scroll.png)
+![classic scroll area] (https://github.com/reevesba/peoplecode/blob/master/fluid-scroll-areas/images/classic-scroll.png)
 
 ## Fluid Scroll Area Example
 
