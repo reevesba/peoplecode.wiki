@@ -1,6 +1,7 @@
 # Introduction
-Developing scroll areas in Fluid can be challenging. In classic, several row action buttons are provided by default. This includes row insert, row delete, Top, Previous, Row Counter, Next, Bottom, Find and View All. In contrast, Fluid scroll areas only include row insert and row delete by default. Many users rely on this functionality and would find the page to be less useful without it.
-This wiki will discuss the development of some of these row action buttons/links. Specifically, the development of row insert, row delete, Previous, Next, Row Counter and View All row action buttons will be covered. This includes functionality and style considerations. 
+Developing scroll areas in fluid can be surprising. In classic, several row action buttons are provided by default. These include row insert, row delete, top, previous, row counter, next, bottom, find and view all. In contrast, fluid scroll areas only include row insert and row delete by default. According to a paper published by Oracle, scroll buttons are not yet supported in fluid scroll areas [1]. Many users rely on this functionality and would find the page to be less useful without it.
+
+This wiki will discuss the development of some of these row action buttons/links and is meant to serve as a quick-start guide or reference. 
 
 # Definitions
 - Previous: Controls how a user can move to a previous row in the grid. Image is the default setting, and the Show Previous Row button is the default image. 
@@ -17,9 +18,16 @@ The hightlighted row action buttons are provided by default. As I will show, the
 # Fluid Scroll Area Example
 The first step is to save a copy of the classic page as a fluid page. 
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/save-as-classic-1.png|alt=saveas1]]
+Name the page and select ok.
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/save-as-classic-2.png|alt=saveas2]]
 
-Next, edit the page properties to make it fluid official. 
+Next, edit the page properties to make it fluid. 
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/page-props.png|alt=pageprops]]
+
+Note: It will be necessary to create a new fluid component for the fluid page. As this the focus of this wiki is scroll area development, this step will not be covered.
+
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-default.png|alt=fluiddefault]]
+As you can see, the scroll area doesn't appear how you would expect it to. The row actions buttons will need to be implemented by a developer.
 
 ## Implementing Fluid Scroll Area Controls
 
@@ -34,3 +42,5 @@ Next, edit the page properties to make it fluid official.
 ### Row Counter
 
 ### View All
+
+## Styling Fluid Scroll Area Controls
