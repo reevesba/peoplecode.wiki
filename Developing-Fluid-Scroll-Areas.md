@@ -17,19 +17,17 @@ The following page is a setup page for CWU's field experience log. The purpose i
 The hightlighted row action buttons are provided by default. As I will show, the same is not true when converting to the fluid user interface design. 
 
 # Fluid Scroll Area Example
-The first step is to save a copy of the classic page as a fluid page. 
+In order to demonstrate fluid scroll area development, I converted the previous classic page example to fluid. This is out of scope for this article, but I will include the steps below.
 
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/save-as-classic-1.png|alt=saveas1]]
+1. Create the fluid component
+2. Create the fluid page and add to fluid component
+3. Update PeopleCode references
+4. Update or delete unsupported controls
+5. Enable search page (I used a pivot grid in this example)
+6. Adjust and finalize layout
+7. Implement responsive and adaptive behaviors
 
-Name the page and select ok.
-
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/save-as-classic-2.png|alt=saveas2]]
-
-Next, edit the page properties to make it fluid. 
-
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/page-props.png|alt=pageprops]]
-
-Note: It will be necessary to create a new fluid component for the fluid page. As the focus of this wiki is scroll area development, this step will not be covered.
+Our new fluid page is shown below after completing steps 1, 2, 3, and 5.
 
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
 
