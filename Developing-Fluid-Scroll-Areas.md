@@ -31,7 +31,7 @@ Next, edit the page properties to make it fluid.
 
 Note: It will be necessary to create a new fluid component for the fluid page. As the focus of this wiki is scroll area development, this step will not be covered.
 
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-default.png|alt=fluiddefault]]
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
 
 As you can see, the scroll area doesn't appear how you would expect it to. The row actions buttons will need to be implemented by a developer.
 
