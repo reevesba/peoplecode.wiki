@@ -33,8 +33,8 @@ In order to demonstrate fluid scroll area development, the previous classic page
 Our new fluid page is shown in figure 2 after completing steps 1, 2, 3, and 5.
 
 <p align="center">
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-**Figure 2: Fluid page after conversion from classic.**
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-default.png|alt=fluiddefault]]
+<b>Figure 2: Fluid page after conversion from classic.</b>
 </p>
 
 As you can see, the scroll area doesn't appear how you would expect. The row actions buttons will need to be implemented by a developer.
@@ -48,8 +48,8 @@ Row insert is one of two scroll action buttons provided by default. The easiest 
 A custom row insert button/link can be used instead. This may be a good option for those who want more control over the button. If this is the chosen method, the first step is to hide the existing row insert button. This can be accomplished by selecting the 'No Row Insert' checkbox in the scroll area properties use tab (see figure 3).
 
 <p align="center">
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-**Figure 3: Scroll Area Properties: hiding insert row button.**
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/no-row-insert.png|alt=norowinsert]]
+<b>Figure 3: Scroll Area Properties: hiding insert row button.</b>
 </p>
 
 Once the default button is hidden, use one of the two methods described in the following sections.
@@ -62,8 +62,8 @@ Once the default button is hidden, use one of the two methods described in the f
 Like row insert, row delete is provided by default. Row delete can also be implemented with custom buttons/links, but the 'No Row Delete' checkbox must be checked in the scroll area properties (see figure 4).
 
 <p align="center">
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-**Figure 4: Scroll Area Properties: hiding delete row button.**
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/no-row-delete.png|alt=norowdelete]]
+<b>Figure 4: Scroll Area Properties: hiding delete row button.</b>
 </p>
 
 With the default delete button disabled, custom row delete buttons can be created similarily to the row insert button.
@@ -92,11 +92,11 @@ To get started, follow the proceeding steps.
 Here are a couple of examples from various projects I have developed at CWU.
 
 <p align="center">
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-**Figure X: Admissions Application Scroll Area.**
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/admissions-application.png|alt=application]]
+<b>Figure 5: Admissions Application Scroll Area.</b>
 </p>
 
 <p align="center">
-[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-**Figure Y: Field Experience Log Scroll Area**
+[[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/field-experience.png|alt=fieldexperience]]
+<b>Figure 6: Field Experience Log Scroll Area</b>
 </p>
