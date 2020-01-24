@@ -12,9 +12,9 @@ This wiki will discuss the development of some of these row action buttons/links
 # Classic Scroll Area Example
 Figure 1 shows a setup page for CWU's field experience log. The purpose is to associate schools with school districts. Scroll level 0 shows the school district and the scroll area at level 1 shows the related schools. As you can see, this page is implemeted in the classic paradigm. 
 
+<p align="center" style="font-weight: bold">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/classic-scroll.png|alt=classicscroll]]
-<p align="center">
-*Figure 1: Classic page with scroll area.*
+Figure 1: Classic page with scroll area.
 </p>
 
 The hightlighted row action buttons are provided by default. As demonstrated in figure 2, the same is not true when converting to the fluid user interface design. 
