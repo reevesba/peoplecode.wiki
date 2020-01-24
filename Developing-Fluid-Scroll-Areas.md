@@ -14,7 +14,7 @@ Figure 1 shows a setup page for CWU's field experience log. The purpose is to as
 
 <p align="center">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/classic-scroll.png|alt=classicscroll]]
-Figure 1: Classic page with scroll area.
+**Figure 1: Classic page with scroll area.**
 </p>
 
 The hightlighted row action buttons are provided by default. As demonstrated in figure 2, the same is not true when converting to the fluid user interface design. 
@@ -34,7 +34,7 @@ Our new fluid page is shown in figure 2 after completing steps 1, 2, 3, and 5.
 
 <p align="center">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-*Figure 2: Fluid page after conversion from classic.*
+**Figure 2: Fluid page after conversion from classic.**
 </p>
 
 As you can see, the scroll area doesn't appear how you would expect. The row actions buttons will need to be implemented by a developer.
@@ -49,7 +49,7 @@ A custom row insert button/link can be used instead. This may be a good option f
 
 <p align="center">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-*Figure 3: Scroll Area Properties: hiding insert row button.*
+**Figure 3: Scroll Area Properties: hiding insert row button.**
 </p>
 
 Once the default button is hidden, use one of the two methods described in the following sections.
@@ -63,7 +63,7 @@ Like row insert, row delete is provided by default. Row delete can also be imple
 
 <p align="center">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-*Figure 4: Scroll Area Properties: hiding delete row button.*
+**Figure 4: Scroll Area Properties: hiding delete row button.**
 </p>
 
 With the default delete button disabled, custom row delete buttons can be created similarily to the row insert button.
@@ -93,10 +93,10 @@ Here are a couple of examples from various projects I have developed at CWU.
 
 <p align="center">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-*Figure X: Admissions Application Scroll Area.*
+**Figure X: Admissions Application Scroll Area.**
 </p>
 
 <p align="center">
 [[https://raw.githubusercontent.com/reevesba/peoplecode/master/fluid-scroll-areas/images/fluid-scroll-initial.png|alt=fluidinit]]
-*Figure Y: Field Experience Log Scroll Area*
+**Figure Y: Field Experience Log Scroll Area**
 </p>
